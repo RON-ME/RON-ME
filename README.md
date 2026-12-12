@@ -1,6 +1,6 @@
 <!-- HERO -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:8B5CF6,100:EC4899&height=230&section=header&text=THE%20FULL%20LOOP&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=CODE%20%E2%80%A2%20DATA%20%E2%80%A2%20SHIP%20%E2%80%A2%20DESIGN%20IN%203D&descAlignY=60&descSize=18" alt="The Full Loop: Code, Data, Ship, Design in 3D" width="100%" />
+  <img src="https://raw.githubusercontent.com/RON-ME/RON-ME/main/assets/full-loop-banner.svg" alt="A floating workspace: code editor, data chart, Docker containers, and 3D interface" width="100%" />
 </p>
 
 <h1 align="center">Hi, I'm Bismarck 👋</h1>
