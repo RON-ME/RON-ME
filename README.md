@@ -108,6 +108,11 @@ Not 3D for decoration: space, movement, and hierarchy should make an interface e
   <tr>
     <td align="center" colspan="2"><img src="https://streak-stats.demolab.com?user=RON-ME&theme=dark&hide_border=true&background=0A0E1A&ring=00D4FF&fire=EC4899&currStreakLabel=8B5CF6" alt="RON-ME GitHub streak" /></td>
   </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <a href="https://www.readmecodegen.com/leetcode-stats-generator/leetcode-stats-card-generator-for-github"><img src="https://www.readmecodegen.com/api/leetcode-stats?username=2eb00lTnKb&theme=github_dark" alt="LeetCode Stats" /></a>
+    </td>
+  </tr>
 </table>
 
 <!-- CONNECT -->
