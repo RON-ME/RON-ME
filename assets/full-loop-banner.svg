@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="560" viewBox="0 0 1500 560" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1500" y2="560" gradientUnits="userSpaceOnUse"><stop stop-color="#0A0E1A"/><stop offset=".55" stop-color="#11162A"/><stop offset="1" stop-color="#160F27"/></linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#00D4FF"/><stop offset=".52" stop-color="#8B5CF6"/><stop offset="1" stop-color="#EC4899"/></linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#00D4FF" stop-opacity=".32"/><stop offset="1" stop-color="#00D4FF" stop-opacity=".02"/></linearGradient>
+    <linearGradient id="pink" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#EC4899" stop-opacity=".3"/><stop offset="1" stop-color="#8B5CF6" stop-opacity=".04"/></linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" stroke="#8B5CF6" stroke-opacity=".09"/></pattern>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feGaussianBlur in="SourceAlpha" stdDeviation="15"/><feOffset dy="16"/><feComponentTransfer><feFuncA type="linear" slope=".42"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1500" height="560" rx="28" fill="url(#bg)"/>
+  <rect width="1500" height="560" rx="28" fill="url(#grid)"/>
+  <ellipse cx="285" cy="95" rx="270" ry="150" fill="#00D4FF" fill-opacity=".09"/>
+  <ellipse cx="1240" cy="445" rx="300" ry="170" fill="#EC4899" fill-opacity=".08"/>
+  <path d="M140 421 720 514l630-136" stroke="url(#edge)" stroke-opacity=".28" stroke-width="2"/>
+  <path d="M330 457 721 520l440-95" stroke="#00D4FF" stroke-opacity=".18" stroke-width="1"/>
+
+  <g filter="url(#shadow)" transform="rotate(-5 340 270)">
+    <rect x="110" y="142" width="438" height="255" rx="18" fill="#10182A" stroke="#00D4FF" stroke-opacity=".8" stroke-width="2"/>
+    <path d="M110 160a18 18 0 0 1 18-18h402a18 18 0 0 1 18 18v31H110v-31Z" fill="#151E32"/>
+    <circle cx="137" cy="166" r="5" fill="#EC4899"/><circle cx="156" cy="166" r="5" fill="#8B5CF6"/><circle cx="175" cy="166" r="5" fill="#00D4FF"/>
+    <text x="201" y="172" fill="#9BA8C7" font-family="monospace" font-size="13">api.py  ·  full-loop-service</text>
+    <text x="139" y="228" fill="#8B5CF6" font-family="monospace" font-size="15">01</text><text x="176" y="228" fill="#EC4899" font-family="monospace" font-size="15">@app.get</text><text x="270" y="228" fill="#9BA8C7" font-family="monospace" font-size="15">("/insights")</text>
+    <text x="139" y="261" fill="#8B5CF6" font-family="monospace" font-size="15">02</text><text x="176" y="261" fill="#00D4FF" font-family="monospace" font-size="15">async def</text><text x="267" y="261" fill="#E7EDFF" font-family="monospace" font-size="15">analyze():</text>
+    <text x="139" y="294" fill="#8B5CF6" font-family="monospace" font-size="15">03</text><text x="198" y="294" fill="#9BA8C7" font-family="monospace" font-size="15">data = await pipeline.run()</text>
+    <text x="139" y="327" fill="#8B5CF6" font-family="monospace" font-size="15">04</text><text x="198" y="327" fill="#EC4899" font-family="monospace" font-size="15">return</text><text x="259" y="327" fill="#A7F3D0" font-family="monospace" font-size="15">{"status": "shipped"}</text>
+    <rect x="139" y="353" width="248" height="5" rx="2.5" fill="#00D4FF" fill-opacity=".45"/>
+  </g>
+
+  <g filter="url(#shadow)" transform="rotate(5 1130 250)">
+    <rect x="990" y="118" width="365" height="250" rx="18" fill="#111528" stroke="#EC4899" stroke-opacity=".68" stroke-width="2"/>
+    <text x="1020" y="157" fill="#E7EDFF" font-family="Arial,sans-serif" font-size="15" font-weight="700">LIVE DATA · WEEKLY SIGNAL</text>
+    <path d="M1020 318h304M1020 274h304M1020 230h304M1020 186h304" stroke="#8792B3" stroke-opacity=".15"/>
+    <path d="M1035 298c29-6 34-41 64-34s33 31 62 8 34-61 63-45 38 39 64 19 34-52 63-42" stroke="#00D4FF" stroke-width="4" stroke-linecap="round"/>
+    <path d="M1035 314c24-5 41-15 64-10s39-28 62-17 42-7 63-20 41 13 64-8 39-12 63-30" stroke="#EC4899" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="1224" cy="227" r="5" fill="#00D4FF"/><circle cx="1288" cy="246" r="5" fill="#EC4899"/>
+    <text x="1020" y="344" fill="#8B97B8" font-family="monospace" font-size="11">API EVENTS  ·  INSIGHTS  ·  ITERATE</text>
+  </g>
+
+  <g filter="url(#shadow)" transform="rotate(-2 755 397)">
+    <rect x="606" y="350" width="283" height="126" rx="18" fill="#10182A" stroke="#8B5CF6" stroke-opacity=".8" stroke-width="2"/>
+    <text x="629" y="380" fill="#C9D1D9" font-family="monospace" font-size="13">$ docker compose up</text>
+    <circle cx="637" cy="410" r="7" fill="#00D4FF"/><rect x="654" y="400" width="53" height="23" rx="5" fill="#17233B" stroke="#00D4FF" stroke-opacity=".7"/>
+    <rect x="714" y="400" width="53" height="23" rx="5" fill="#17233B" stroke="#8B5CF6" stroke-opacity=".8"/>
+    <rect x="774" y="400" width="53" height="23" rx="5" fill="#17233B" stroke="#EC4899" stroke-opacity=".8"/>
+    <text x="659" y="416" fill="#B8C6E8" font-family="monospace" font-size="10">API</text><text x="720" y="416" fill="#B8C6E8" font-family="monospace" font-size="10">DATA</text><text x="780" y="416" fill="#B8C6E8" font-family="monospace" font-size="10">WEB</text>
+    <path d="M707 411h7m53 0h7" stroke="#8B5CF6" stroke-width="2"/>
+    <text x="629" y="451" fill="#7C89AB" font-family="monospace" font-size="11">BUILD  →  TEST  →  SHIP</text>
+  </g>
+
+  <g filter="url(#shadow)" transform="rotate(7 788 180)">
+    <rect x="666" y="75" width="236" height="216" rx="18" fill="#15162D" stroke="url(#edge)" stroke-width="2"/>
+    <rect x="681" y="90" width="206" height="126" rx="12" fill="url(#pink)"/>
+    <path d="M708 179c18-44 37-54 57-30s34 33 51 3 35-31 50-7" stroke="#00D4FF" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="760" cy="149" r="30" fill="#8B5CF6" fill-opacity=".24" stroke="#8B5CF6" stroke-opacity=".9"/>
+    <path d="m747 152 12-16 13 16-13 13-12-13Z" fill="#EC4899" fill-opacity=".82"/>
+    <text x="686" y="246" fill="#F1F4FF" font-family="Arial,sans-serif" font-size="15" font-weight="700">SPATIAL UI / 3D</text>
+    <text x="686" y="269" fill="#A2ACCA" font-family="monospace" font-size="11">DEPTH · MOTION · CLARITY</text>
+  </g>
+
+  <text x="92" y="492" fill="#E7EDFF" font-family="Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="3">CODE  ·  DATA  ·  SHIP  ·  DESIGN IN 3D</text>
+  <text x="1294" y="492" fill="#8D9ABB" font-family="monospace" font-size="12" text-anchor="end">BISMARCK BIWOTT RONO</text>
+  <rect x="92" y="510" width="1316" height="2" rx="1" fill="url(#edge)" fill-opacity=".8"/>
+</svg>
