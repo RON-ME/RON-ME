@@ -1,0 +1,442 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 690" role="img" aria-labelledby="title description">
+<title id="title">A tree of public GitHub coding activity</title>
+<desc id="description">6 active coding days, 23 commits, and 3 projects over the past 365 days. Hover over a leaf for its project and change summary.</desc>
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#101a30"/><stop offset="1" stop-color="#07111d"/></linearGradient><linearGradient id="trunk" x2="0" y2="1"><stop stop-color="#c8915e"/><stop offset="1" stop-color="#76513d"/></linearGradient></defs>
+<rect width="100%" height="100%" rx="24" fill="url(#sky)"/>
+<text x="500" y="46" text-anchor="middle" fill="#e6f4ea" font-family="system-ui,sans-serif" font-size="27" font-weight="700">A year of growing, one day at a time</text>
+<text x="500" y="77" text-anchor="middle" fill="#a9c2bd" font-family="system-ui,sans-serif" font-size="15">6 active days  ·  23 commits  ·  3 projects</text>
+<path d="M500 640 C489 560 512 490 500 414 C492 340 508 264 500 146" fill="none" stroke="url(#trunk)" stroke-width="18" stroke-linecap="round"/>
+<path d="M500 169 C455 162 390 161 150 153" fill="none" stroke="#75553f" stroke-width="3" stroke-linecap="round"/>
+<path d="M500 169 C545 162 610 161 850 153" fill="none" stroke="#75553f" stroke-width="3" stroke-linecap="round"/>
+<text x="116" y="158" text-anchor="end" fill="#a9c2bd" font-family="system-ui,sans-serif" font-size="12">Dec 2025</text>
+<circle cx="232.0" cy="153.0" r="1.5" fill="#456052"/>
+<circle cx="212.0" cy="155.0" r="1.5" fill="#456052"/>
+<circle cx="192.0" cy="153.0" r="1.5" fill="#456052"/>
+<circle cx="172.0" cy="155.0" r="1.5" fill="#456052"/>
+<circle cx="528.0" cy="153.0" r="1.5" fill="#456052"/>
+<circle cx="549.4" cy="155.0" r="1.5" fill="#456052"/>
+<circle cx="570.9" cy="153.0" r="1.5" fill="#456052"/>
+<circle cx="592.3" cy="155.0" r="1.5" fill="#456052"/>
+<circle cx="613.7" cy="153.0" r="1.5" fill="#456052"/>
+<circle cx="635.1" cy="155.0" r="1.5" fill="#456052"/>
+<circle cx="656.6" cy="153.0" r="1.5" fill="#456052"/>
+<circle cx="678.0" cy="155.0" r="1.5" fill="#456052"/>
+<circle cx="699.4" cy="153.0" r="1.5" fill="#456052"/>
+<circle cx="720.9" cy="155.0" r="1.5" fill="#456052"/>
+<circle cx="742.3" cy="153.0" r="1.5" fill="#456052"/>
+<circle cx="763.7" cy="155.0" r="1.5" fill="#456052"/>
+<circle cx="785.1" cy="153.0" r="1.5" fill="#456052"/>
+<circle cx="806.6" cy="155.0" r="1.5" fill="#456052"/>
+<circle cx="828.0" cy="153.0" r="1.5" fill="#456052"/>
+<path d="M500 206 C455 199 390 198 150 190" fill="none" stroke="#75553f" stroke-width="3" stroke-linecap="round"/>
+<path d="M500 206 C545 199 610 198 850 190" fill="none" stroke="#75553f" stroke-width="3" stroke-linecap="round"/>
+<text x="116" y="195" text-anchor="end" fill="#a9c2bd" font-family="system-ui,sans-serif" font-size="12">Jan 2026</text>
+<circle cx="472.0" cy="190.0" r="1.5" fill="#456052"/>
+<circle cx="452.0" cy="192.0" r="1.5" fill="#456052"/>
+<circle cx="432.0" cy="190.0" r="1.5" fill="#456052"/>
+<circle cx="412.0" cy="192.0" r="1.5" fill="#456052"/>
+<circle cx="392.0" cy="190.0" r="1.5" fill="#456052"/>
+<circle cx="372.0" cy="192.0" r="1.5" fill="#456052"/>
+<circle cx="352.0" cy="190.0" r="1.5" fill="#456052"/>
+<circle cx="332.0" cy="192.0" r="1.5" fill="#456052"/>
+<circle cx="312.0" cy="190.0" r="1.5" fill="#456052"/>
+<circle cx="292.0" cy="192.0" r="1.5" fill="#456052"/>
+<circle cx="272.0" cy="190.0" r="1.5" fill="#456052"/>
+<circle cx="252.0" cy="192.0" r="1.5" fill="#456052"/>
+<circle cx="232.0" cy="190.0" r="1.5" fill="#456052"/>
+<circle cx="212.0" cy="192.0" r="1.5" fill="#456052"/>
+<circle cx="192.0" cy="190.0" r="1.5" fill="#456052"/>
+<circle cx="172.0" cy="192.0" r="1.5" fill="#456052"/>
+<circle cx="528.0" cy="190.0" r="1.5" fill="#456052"/>
+<circle cx="549.4" cy="192.0" r="1.5" fill="#456052"/>
+<circle cx="570.9" cy="190.0" r="1.5" fill="#456052"/>
+<circle cx="592.3" cy="192.0" r="1.5" fill="#456052"/>
+<circle cx="613.7" cy="190.0" r="1.5" fill="#456052"/>
+<circle cx="635.1" cy="192.0" r="1.5" fill="#456052"/>
+<circle cx="656.6" cy="190.0" r="1.5" fill="#456052"/>
+<circle cx="678.0" cy="192.0" r="1.5" fill="#456052"/>
+<circle cx="699.4" cy="190.0" r="1.5" fill="#456052"/>
+<circle cx="720.9" cy="192.0" r="1.5" fill="#456052"/>
+<circle cx="742.3" cy="190.0" r="1.5" fill="#456052"/>
+<circle cx="763.7" cy="192.0" r="1.5" fill="#456052"/>
+<circle cx="785.1" cy="190.0" r="1.5" fill="#456052"/>
+<circle cx="806.6" cy="192.0" r="1.5" fill="#456052"/>
+<circle cx="828.0" cy="190.0" r="1.5" fill="#456052"/>
+<path d="M500 243 C455 236 390 235 150 227" fill="none" stroke="#75553f" stroke-width="3" stroke-linecap="round"/>
+<path d="M500 243 C545 236 610 235 850 227" fill="none" stroke="#75553f" stroke-width="3" stroke-linecap="round"/>
+<text x="116" y="232" text-anchor="end" fill="#a9c2bd" font-family="system-ui,sans-serif" font-size="12">Feb 2026</text>
+<circle cx="472.0" cy="227.0" r="1.5" fill="#456052"/>
+<circle cx="448.9" cy="229.0" r="1.5" fill="#456052"/>
+<circle cx="425.8" cy="227.0" r="1.5" fill="#456052"/>
+<circle cx="402.8" cy="229.0" r="1.5" fill="#456052"/>
+<circle cx="379.7" cy="227.0" r="1.5" fill="#456052"/>
+<circle cx="356.6" cy="229.0" r="1.5" fill="#456052"/>
+<circle cx="333.5" cy="227.0" r="1.5" fill="#456052"/>
+<circle cx="310.5" cy="229.0" r="1.5" fill="#456052"/>
+<circle cx="287.4" cy="227.0" r="1.5" fill="#456052"/>
+<circle cx="264.3" cy="229.0" r="1.5" fill="#456052"/>
+<circle cx="241.2" cy="227.0" r="1.5" fill="#456052"/>
+<circle cx="218.2" cy="229.0" r="1.5" fill="#456052"/>
+<circle cx="195.1" cy="227.0" r="1.5" fill="#456052"/>
+<circle cx="172.0" cy="229.0" r="1.5" fill="#456052"/>
+<circle cx="528.0" cy="227.0" r="1.5" fill="#456052"/>
+<circle cx="551.1" cy="229.0" r="1.5" fill="#456052"/>
+<circle cx="574.2" cy="227.0" r="1.5" fill="#456052"/>
+<circle cx="597.2" cy="229.0" r="1.5" fill="#456052"/>
+<circle cx="620.3" cy="227.0" r="1.5" fill="#456052"/>
+<circle cx="643.4" cy="229.0" r="1.5" fill="#456052"/>
+<circle cx="666.5" cy="227.0" r="1.5" fill="#456052"/>
+<circle cx="689.5" cy="229.0" r="1.5" fill="#456052"/>
+<circle cx="712.6" cy="227.0" r="1.5" fill="#456052"/>
+<circle cx="735.7" cy="229.0" r="1.5" fill="#456052"/>
+<circle cx="758.8" cy="227.0" r="1.5" fill="#456052"/>
+<circle cx="781.8" cy="229.0" r="1.5" fill="#456052"/>
+<circle cx="804.9" cy="227.0" r="1.5" fill="#456052"/>
+<circle cx="828.0" cy="229.0" r="1.5" fill="#456052"/>
+<path d="M500 280 C455 273 390 272 150 264" fill="none" stroke="#75553f" stroke-width="3" stroke-linecap="round"/>
+<path d="M500 280 C545 273 610 272 850 264" fill="none" stroke="#75553f" stroke-width="3" stroke-linecap="round"/>
+<text x="116" y="269" text-anchor="end" fill="#a9c2bd" font-family="system-ui,sans-serif" font-size="12">Mar 2026</text>
+<circle cx="472.0" cy="264.0" r="1.5" fill="#456052"/>
+<circle cx="452.0" cy="266.0" r="1.5" fill="#456052"/>
+<circle cx="432.0" cy="264.0" r="1.5" fill="#456052"/>
+<circle cx="412.0" cy="266.0" r="1.5" fill="#456052"/>
+<circle cx="392.0" cy="264.0" r="1.5" fill="#456052"/>
+<circle cx="372.0" cy="266.0" r="1.5" fill="#456052"/>
+<circle cx="352.0" cy="264.0" r="1.5" fill="#456052"/>
+<circle cx="332.0" cy="266.0" r="1.5" fill="#456052"/>
+<circle cx="312.0" cy="264.0" r="1.5" fill="#456052"/>
+<circle cx="292.0" cy="266.0" r="1.5" fill="#456052"/>
+<circle cx="272.0" cy="264.0" r="1.5" fill="#456052"/>
+<circle cx="252.0" cy="266.0" r="1.5" fill="#456052"/>
+<circle cx="232.0" cy="264.0" r="1.5" fill="#456052"/>
+<circle cx="212.0" cy="266.0" r="1.5" fill="#456052"/>
+<circle cx="192.0" cy="264.0" r="1.5" fill="#456052"/>
+<circle cx="172.0" cy="266.0" r="1.5" fill="#456052"/>
+<circle cx="528.0" cy="264.0" r="1.5" fill="#456052"/>
+<circle cx="549.4" cy="266.0" r="1.5" fill="#456052"/>
+<circle cx="570.9" cy="264.0" r="1.5" fill="#456052"/>
+<circle cx="592.3" cy="266.0" r="1.5" fill="#456052"/>
+<circle cx="613.7" cy="264.0" r="1.5" fill="#456052"/>
+<circle cx="635.1" cy="266.0" r="1.5" fill="#456052"/>
+<circle cx="656.6" cy="264.0" r="1.5" fill="#456052"/>
+<circle cx="678.0" cy="266.0" r="1.5" fill="#456052"/>
+<circle cx="699.4" cy="264.0" r="1.5" fill="#456052"/>
+<circle cx="720.9" cy="266.0" r="1.5" fill="#456052"/>
+<circle cx="742.3" cy="264.0" r="1.5" fill="#456052"/>
+<circle cx="763.7" cy="266.0" r="1.5" fill="#456052"/>
+<circle cx="785.1" cy="264.0" r="1.5" fill="#456052"/>
+<circle cx="806.6" cy="266.0" r="1.5" fill="#456052"/>
+<circle cx="828.0" cy="264.0" r="1.5" fill="#456052"/>
+<path d="M500 317 C455 310 390 309 150 301" fill="none" stroke="#75553f" stroke-width="3" stroke-linecap="round"/>
+<path d="M500 317 C545 310 610 309 850 301" fill="none" stroke="#75553f" stroke-width="3" stroke-linecap="round"/>
+<text x="116" y="306" text-anchor="end" fill="#a9c2bd" font-family="system-ui,sans-serif" font-size="12">Apr 2026</text>
+<circle cx="472.0" cy="301.0" r="1.5" fill="#456052"/>
+<circle cx="450.6" cy="303.0" r="1.5" fill="#456052"/>
+<circle cx="429.1" cy="301.0" r="1.5" fill="#456052"/>
+<circle cx="407.7" cy="303.0" r="1.5" fill="#456052"/>
+<circle cx="386.3" cy="301.0" r="1.5" fill="#456052"/>
+<circle cx="364.9" cy="303.0" r="1.5" fill="#456052"/>
+<circle cx="343.4" cy="301.0" r="1.5" fill="#456052"/>
+<circle cx="322.0" cy="303.0" r="1.5" fill="#456052"/>
+<circle cx="300.6" cy="301.0" r="1.5" fill="#456052"/>
+<circle cx="279.1" cy="303.0" r="1.5" fill="#456052"/>
+<circle cx="257.7" cy="301.0" r="1.5" fill="#456052"/>
+<circle cx="236.3" cy="303.0" r="1.5" fill="#456052"/>
+<circle cx="214.9" cy="301.0" r="1.5" fill="#456052"/>
+<circle cx="193.4" cy="303.0" r="1.5" fill="#456052"/>
+<circle cx="172.0" cy="301.0" r="1.5" fill="#456052"/>
+<circle cx="528.0" cy="301.0" r="1.5" fill="#456052"/>
+<circle cx="549.4" cy="303.0" r="1.5" fill="#456052"/>
+<circle cx="570.9" cy="301.0" r="1.5" fill="#456052"/>
+<circle cx="592.3" cy="303.0" r="1.5" fill="#456052"/>
+<circle cx="613.7" cy="301.0" r="1.5" fill="#456052"/>
+<circle cx="635.1" cy="303.0" r="1.5" fill="#456052"/>
+<circle cx="656.6" cy="301.0" r="1.5" fill="#456052"/>
+<circle cx="678.0" cy="303.0" r="1.5" fill="#456052"/>
+<circle cx="699.4" cy="301.0" r="1.5" fill="#456052"/>
+<circle cx="720.9" cy="303.0" r="1.5" fill="#456052"/>
+<circle cx="742.3" cy="301.0" r="1.5" fill="#456052"/>
+<circle cx="763.7" cy="303.0" r="1.5" fill="#456052"/>
+<circle cx="785.1" cy="301.0" r="1.5" fill="#456052"/>
+<circle cx="806.6" cy="303.0" r="1.5" fill="#456052"/>
+<circle cx="828.0" cy="301.0" r="1.5" fill="#456052"/>
+<path d="M500 354 C455 347 390 346 150 338" fill="none" stroke="#75553f" stroke-width="3" stroke-linecap="round"/>
+<path d="M500 354 C545 347 610 346 850 338" fill="none" stroke="#75553f" stroke-width="3" stroke-linecap="round"/>
+<text x="116" y="343" text-anchor="end" fill="#a9c2bd" font-family="system-ui,sans-serif" font-size="12">May 2026</text>
+<circle cx="472.0" cy="338.0" r="1.5" fill="#456052"/>
+<circle cx="452.0" cy="340.0" r="1.5" fill="#456052"/>
+<circle cx="432.0" cy="338.0" r="1.5" fill="#456052"/>
+<circle cx="412.0" cy="340.0" r="1.5" fill="#456052"/>
+<circle cx="392.0" cy="338.0" r="1.5" fill="#456052"/>
+<circle cx="372.0" cy="340.0" r="1.5" fill="#456052"/>
+<circle cx="352.0" cy="338.0" r="1.5" fill="#456052"/>
+<circle cx="332.0" cy="340.0" r="1.5" fill="#456052"/>
+<circle cx="312.0" cy="338.0" r="1.5" fill="#456052"/>
+<circle cx="292.0" cy="340.0" r="1.5" fill="#456052"/>
+<circle cx="272.0" cy="338.0" r="1.5" fill="#456052"/>
+<circle cx="252.0" cy="340.0" r="1.5" fill="#456052"/>
+<circle cx="232.0" cy="338.0" r="1.5" fill="#456052"/>
+<circle cx="212.0" cy="340.0" r="1.5" fill="#456052"/>
+<circle cx="192.0" cy="338.0" r="1.5" fill="#456052"/>
+<circle cx="172.0" cy="340.0" r="1.5" fill="#456052"/>
+<circle cx="528.0" cy="338.0" r="1.5" fill="#456052"/>
+<circle cx="549.4" cy="340.0" r="1.5" fill="#456052"/>
+<circle cx="570.9" cy="338.0" r="1.5" fill="#456052"/>
+<circle cx="592.3" cy="340.0" r="1.5" fill="#456052"/>
+<circle cx="613.7" cy="338.0" r="1.5" fill="#456052"/>
+<circle cx="635.1" cy="340.0" r="1.5" fill="#456052"/>
+<circle cx="656.6" cy="338.0" r="1.5" fill="#456052"/>
+<circle cx="678.0" cy="340.0" r="1.5" fill="#456052"/>
+<circle cx="699.4" cy="338.0" r="1.5" fill="#456052"/>
+<circle cx="720.9" cy="340.0" r="1.5" fill="#456052"/>
+<circle cx="742.3" cy="338.0" r="1.5" fill="#456052"/>
+<circle cx="763.7" cy="340.0" r="1.5" fill="#456052"/>
+<circle cx="785.1" cy="338.0" r="1.5" fill="#456052"/>
+<circle cx="806.6" cy="340.0" r="1.5" fill="#456052"/>
+<circle cx="828.0" cy="338.0" r="1.5" fill="#456052"/>
+<path d="M500 391 C455 384 390 383 150 375" fill="none" stroke="#75553f" stroke-width="3" stroke-linecap="round"/>
+<path d="M500 391 C545 384 610 383 850 375" fill="none" stroke="#75553f" stroke-width="3" stroke-linecap="round"/>
+<text x="116" y="380" text-anchor="end" fill="#a9c2bd" font-family="system-ui,sans-serif" font-size="12">Jun 2026</text>
+<circle cx="472.0" cy="375.0" r="1.5" fill="#456052"/>
+<circle cx="450.6" cy="377.0" r="1.5" fill="#456052"/>
+<circle cx="429.1" cy="375.0" r="1.5" fill="#456052"/>
+<circle cx="407.7" cy="377.0" r="1.5" fill="#456052"/>
+<circle cx="386.3" cy="375.0" r="1.5" fill="#456052"/>
+<circle cx="364.9" cy="377.0" r="1.5" fill="#456052"/>
+<circle cx="343.4" cy="375.0" r="1.5" fill="#456052"/>
+<circle cx="322.0" cy="377.0" r="1.5" fill="#456052"/>
+<circle cx="300.6" cy="375.0" r="1.5" fill="#456052"/>
+<circle cx="279.1" cy="377.0" r="1.5" fill="#456052"/>
+<circle cx="257.7" cy="375.0" r="1.5" fill="#456052"/>
+<circle cx="236.3" cy="377.0" r="1.5" fill="#456052"/>
+<circle cx="214.9" cy="375.0" r="1.5" fill="#456052"/>
+<circle cx="193.4" cy="377.0" r="1.5" fill="#456052"/>
+<circle cx="172.0" cy="375.0" r="1.5" fill="#456052"/>
+<circle cx="528.0" cy="375.0" r="1.5" fill="#456052"/>
+<circle cx="549.4" cy="377.0" r="1.5" fill="#456052"/>
+<circle cx="570.9" cy="375.0" r="1.5" fill="#456052"/>
+<circle cx="592.3" cy="377.0" r="1.5" fill="#456052"/>
+<circle cx="613.7" cy="375.0" r="1.5" fill="#456052"/>
+<circle cx="635.1" cy="377.0" r="1.5" fill="#456052"/>
+<circle cx="656.6" cy="375.0" r="1.5" fill="#456052"/>
+<circle cx="678.0" cy="377.0" r="1.5" fill="#456052"/>
+<circle cx="699.4" cy="375.0" r="1.5" fill="#456052"/>
+<circle cx="720.9" cy="377.0" r="1.5" fill="#456052"/>
+<circle cx="742.3" cy="375.0" r="1.5" fill="#456052"/>
+<circle cx="763.7" cy="377.0" r="1.5" fill="#456052"/>
+<circle cx="785.1" cy="375.0" r="1.5" fill="#456052"/>
+<circle cx="806.6" cy="377.0" r="1.5" fill="#456052"/>
+<circle cx="828.0" cy="375.0" r="1.5" fill="#456052"/>
+<path d="M500 428 C455 421 390 420 150 412" fill="none" stroke="#75553f" stroke-width="3" stroke-linecap="round"/>
+<path d="M500 428 C545 421 610 420 850 412" fill="none" stroke="#75553f" stroke-width="3" stroke-linecap="round"/>
+<text x="116" y="417" text-anchor="end" fill="#a9c2bd" font-family="system-ui,sans-serif" font-size="12">Jul 2026</text>
+<circle cx="472.0" cy="412.0" r="1.5" fill="#456052"/>
+<circle cx="452.0" cy="414.0" r="1.5" fill="#456052"/>
+<circle cx="432.0" cy="412.0" r="1.5" fill="#456052"/>
+<circle cx="412.0" cy="414.0" r="1.5" fill="#456052"/>
+<circle cx="392.0" cy="412.0" r="1.5" fill="#456052"/>
+<circle cx="372.0" cy="414.0" r="1.5" fill="#456052"/>
+<circle cx="352.0" cy="412.0" r="1.5" fill="#456052"/>
+<circle cx="332.0" cy="414.0" r="1.5" fill="#456052"/>
+<circle cx="312.0" cy="412.0" r="1.5" fill="#456052"/>
+<circle cx="292.0" cy="414.0" r="1.5" fill="#456052"/>
+<circle cx="272.0" cy="412.0" r="1.5" fill="#456052"/>
+<circle cx="252.0" cy="414.0" r="1.5" fill="#456052"/>
+<circle cx="232.0" cy="412.0" r="1.5" fill="#456052"/>
+<circle cx="212.0" cy="414.0" r="1.5" fill="#456052"/>
+<circle cx="192.0" cy="412.0" r="1.5" fill="#456052"/>
+<circle cx="172.0" cy="414.0" r="1.5" fill="#456052"/>
+<circle cx="528.0" cy="412.0" r="1.5" fill="#456052"/>
+<circle cx="549.4" cy="414.0" r="1.5" fill="#456052"/>
+<circle cx="570.9" cy="412.0" r="1.5" fill="#456052"/>
+<circle cx="592.3" cy="414.0" r="1.5" fill="#456052"/>
+<circle cx="613.7" cy="412.0" r="1.5" fill="#456052"/>
+<circle cx="635.1" cy="414.0" r="1.5" fill="#456052"/>
+<circle cx="656.6" cy="412.0" r="1.5" fill="#456052"/>
+<circle cx="678.0" cy="414.0" r="1.5" fill="#456052"/>
+<circle cx="699.4" cy="412.0" r="1.5" fill="#456052"/>
+<circle cx="720.9" cy="414.0" r="1.5" fill="#456052"/>
+<circle cx="742.3" cy="412.0" r="1.5" fill="#456052"/>
+<circle cx="763.7" cy="414.0" r="1.5" fill="#456052"/>
+<circle cx="785.1" cy="412.0" r="1.5" fill="#456052"/>
+<circle cx="806.6" cy="414.0" r="1.5" fill="#456052"/>
+<circle cx="828.0" cy="412.0" r="1.5" fill="#456052"/>
+<path d="M500 465 C455 458 390 457 150 449" fill="none" stroke="#75553f" stroke-width="3" stroke-linecap="round"/>
+<path d="M500 465 C545 458 610 457 850 449" fill="none" stroke="#75553f" stroke-width="3" stroke-linecap="round"/>
+<text x="116" y="454" text-anchor="end" fill="#a9c2bd" font-family="system-ui,sans-serif" font-size="12">Aug 2026</text>
+<circle cx="472.0" cy="449.0" r="1.5" fill="#456052"/>
+<circle cx="452.0" cy="451.0" r="1.5" fill="#456052"/>
+<circle cx="432.0" cy="449.0" r="1.5" fill="#456052"/>
+<circle cx="412.0" cy="451.0" r="1.5" fill="#456052"/>
+<circle cx="392.0" cy="449.0" r="1.5" fill="#456052"/>
+<circle cx="372.0" cy="451.0" r="1.5" fill="#456052"/>
+<circle cx="352.0" cy="449.0" r="1.5" fill="#456052"/>
+<circle cx="332.0" cy="451.0" r="1.5" fill="#456052"/>
+<circle cx="312.0" cy="449.0" r="1.5" fill="#456052"/>
+<circle cx="292.0" cy="451.0" r="1.5" fill="#456052"/>
+<circle cx="272.0" cy="449.0" r="1.5" fill="#456052"/>
+<circle cx="252.0" cy="451.0" r="1.5" fill="#456052"/>
+<circle cx="232.0" cy="449.0" r="1.5" fill="#456052"/>
+<circle cx="212.0" cy="451.0" r="1.5" fill="#456052"/>
+<circle cx="192.0" cy="449.0" r="1.5" fill="#456052"/>
+<circle cx="172.0" cy="451.0" r="1.5" fill="#456052"/>
+<circle cx="528.0" cy="449.0" r="1.5" fill="#456052"/>
+<circle cx="549.4" cy="451.0" r="1.5" fill="#456052"/>
+<circle cx="570.9" cy="449.0" r="1.5" fill="#456052"/>
+<circle cx="592.3" cy="451.0" r="1.5" fill="#456052"/>
+<circle cx="613.7" cy="449.0" r="1.5" fill="#456052"/>
+<circle cx="635.1" cy="451.0" r="1.5" fill="#456052"/>
+<circle cx="656.6" cy="449.0" r="1.5" fill="#456052"/>
+<circle cx="678.0" cy="451.0" r="1.5" fill="#456052"/>
+<circle cx="699.4" cy="449.0" r="1.5" fill="#456052"/>
+<circle cx="720.9" cy="451.0" r="1.5" fill="#456052"/>
+<circle cx="742.3" cy="449.0" r="1.5" fill="#456052"/>
+<circle cx="763.7" cy="451.0" r="1.5" fill="#456052"/>
+<circle cx="785.1" cy="449.0" r="1.5" fill="#456052"/>
+<circle cx="806.6" cy="451.0" r="1.5" fill="#456052"/>
+<circle cx="828.0" cy="449.0" r="1.5" fill="#456052"/>
+<path d="M500 502 C455 495 390 494 150 486" fill="none" stroke="#75553f" stroke-width="3" stroke-linecap="round"/>
+<path d="M500 502 C545 495 610 494 850 486" fill="none" stroke="#75553f" stroke-width="3" stroke-linecap="round"/>
+<text x="116" y="491" text-anchor="end" fill="#a9c2bd" font-family="system-ui,sans-serif" font-size="12">Sep 2026</text>
+<circle cx="472.0" cy="486.0" r="1.5" fill="#456052"/>
+<circle cx="450.6" cy="488.0" r="1.5" fill="#456052"/>
+<circle cx="429.1" cy="486.0" r="1.5" fill="#456052"/>
+<circle cx="407.7" cy="488.0" r="1.5" fill="#456052"/>
+<circle cx="386.3" cy="486.0" r="1.5" fill="#456052"/>
+<circle cx="364.9" cy="488.0" r="1.5" fill="#456052"/>
+<circle cx="343.4" cy="486.0" r="1.5" fill="#456052"/>
+<circle cx="322.0" cy="488.0" r="1.5" fill="#456052"/>
+<circle cx="300.6" cy="486.0" r="1.5" fill="#456052"/>
+<circle cx="279.1" cy="488.0" r="1.5" fill="#456052"/>
+<circle cx="257.7" cy="486.0" r="1.5" fill="#456052"/>
+<circle cx="236.3" cy="488.0" r="1.5" fill="#456052"/>
+<circle cx="214.9" cy="486.0" r="1.5" fill="#456052"/>
+<circle cx="193.4" cy="488.0" r="1.5" fill="#456052"/>
+<circle cx="172.0" cy="486.0" r="1.5" fill="#456052"/>
+<circle cx="528.0" cy="486.0" r="1.5" fill="#456052"/>
+<circle cx="549.4" cy="488.0" r="1.5" fill="#456052"/>
+<circle cx="570.9" cy="486.0" r="1.5" fill="#456052"/>
+<circle cx="592.3" cy="488.0" r="1.5" fill="#456052"/>
+<circle cx="613.7" cy="486.0" r="1.5" fill="#456052"/>
+<circle cx="635.1" cy="488.0" r="1.5" fill="#456052"/>
+<circle cx="656.6" cy="486.0" r="1.5" fill="#456052"/>
+<circle cx="678.0" cy="488.0" r="1.5" fill="#456052"/>
+<circle cx="699.4" cy="486.0" r="1.5" fill="#456052"/>
+<circle cx="720.9" cy="488.0" r="1.5" fill="#456052"/>
+<circle cx="742.3" cy="486.0" r="1.5" fill="#456052"/>
+<circle cx="763.7" cy="488.0" r="1.5" fill="#456052"/>
+<circle cx="785.1" cy="486.0" r="1.5" fill="#456052"/>
+<circle cx="806.6" cy="488.0" r="1.5" fill="#456052"/>
+<circle cx="828.0" cy="486.0" r="1.5" fill="#456052"/>
+<path d="M500 539 C455 532 390 531 150 523" fill="none" stroke="#75553f" stroke-width="3" stroke-linecap="round"/>
+<path d="M500 539 C545 532 610 531 850 523" fill="none" stroke="#75553f" stroke-width="3" stroke-linecap="round"/>
+<text x="116" y="528" text-anchor="end" fill="#a9c2bd" font-family="system-ui,sans-serif" font-size="12">Oct 2026</text>
+<circle cx="472.0" cy="523.0" r="1.5" fill="#456052"/>
+<circle cx="452.0" cy="525.0" r="1.5" fill="#456052"/>
+<circle cx="432.0" cy="523.0" r="1.5" fill="#456052"/>
+<circle cx="412.0" cy="525.0" r="1.5" fill="#456052"/>
+<circle cx="392.0" cy="523.0" r="1.5" fill="#456052"/>
+<circle cx="372.0" cy="525.0" r="1.5" fill="#456052"/>
+<circle cx="352.0" cy="523.0" r="1.5" fill="#456052"/>
+<circle cx="332.0" cy="525.0" r="1.5" fill="#456052"/>
+<circle cx="312.0" cy="523.0" r="1.5" fill="#456052"/>
+<circle cx="292.0" cy="525.0" r="1.5" fill="#456052"/>
+<circle cx="272.0" cy="523.0" r="1.5" fill="#456052"/>
+<circle cx="252.0" cy="525.0" r="1.5" fill="#456052"/>
+<circle cx="232.0" cy="523.0" r="1.5" fill="#456052"/>
+<circle cx="212.0" cy="525.0" r="1.5" fill="#456052"/>
+<circle cx="192.0" cy="523.0" r="1.5" fill="#456052"/>
+<circle cx="172.0" cy="525.0" r="1.5" fill="#456052"/>
+<circle cx="528.0" cy="523.0" r="1.5" fill="#456052"/>
+<circle cx="549.4" cy="525.0" r="1.5" fill="#456052"/>
+<circle cx="570.9" cy="523.0" r="1.5" fill="#456052"/>
+<circle cx="592.3" cy="525.0" r="1.5" fill="#456052"/>
+<circle cx="613.7" cy="523.0" r="1.5" fill="#456052"/>
+<circle cx="635.1" cy="525.0" r="1.5" fill="#456052"/>
+<circle cx="656.6" cy="523.0" r="1.5" fill="#456052"/>
+<circle cx="678.0" cy="525.0" r="1.5" fill="#456052"/>
+<circle cx="699.4" cy="523.0" r="1.5" fill="#456052"/>
+<circle cx="720.9" cy="525.0" r="1.5" fill="#456052"/>
+<circle cx="742.3" cy="523.0" r="1.5" fill="#456052"/>
+<circle cx="763.7" cy="525.0" r="1.5" fill="#456052"/>
+<circle cx="785.1" cy="523.0" r="1.5" fill="#456052"/>
+<circle cx="806.6" cy="525.0" r="1.5" fill="#456052"/>
+<circle cx="828.0" cy="523.0" r="1.5" fill="#456052"/>
+<path d="M500 576 C455 569 390 568 150 560" fill="none" stroke="#75553f" stroke-width="3" stroke-linecap="round"/>
+<path d="M500 576 C545 569 610 568 850 560" fill="none" stroke="#75553f" stroke-width="3" stroke-linecap="round"/>
+<text x="116" y="565" text-anchor="end" fill="#a9c2bd" font-family="system-ui,sans-serif" font-size="12">Nov 2026</text>
+<circle cx="472.0" cy="560.0" r="1.5" fill="#456052"/>
+<circle cx="450.6" cy="562.0" r="1.5" fill="#456052"/>
+<circle cx="429.1" cy="560.0" r="1.5" fill="#456052"/>
+<circle cx="407.7" cy="562.0" r="1.5" fill="#456052"/>
+<circle cx="386.3" cy="560.0" r="1.5" fill="#456052"/>
+<circle cx="364.9" cy="562.0" r="1.5" fill="#456052"/>
+<circle cx="343.4" cy="560.0" r="1.5" fill="#456052"/>
+<circle cx="322.0" cy="562.0" r="1.5" fill="#456052"/>
+<circle cx="300.6" cy="560.0" r="1.5" fill="#456052"/>
+<circle cx="279.1" cy="562.0" r="1.5" fill="#456052"/>
+<circle cx="257.7" cy="560.0" r="1.5" fill="#456052"/>
+<circle cx="236.3" cy="562.0" r="1.5" fill="#456052"/>
+<circle cx="214.9" cy="560.0" r="1.5" fill="#456052"/>
+<circle cx="193.4" cy="562.0" r="1.5" fill="#456052"/>
+<circle cx="172.0" cy="560.0" r="1.5" fill="#456052"/>
+<circle cx="528.0" cy="560.0" r="1.5" fill="#456052"/>
+<circle cx="549.4" cy="562.0" r="1.5" fill="#456052"/>
+<circle cx="570.9" cy="560.0" r="1.5" fill="#456052"/>
+<circle cx="592.3" cy="562.0" r="1.5" fill="#456052"/>
+<circle cx="613.7" cy="560.0" r="1.5" fill="#456052"/>
+<circle cx="635.1" cy="562.0" r="1.5" fill="#456052"/>
+<circle cx="656.6" cy="560.0" r="1.5" fill="#456052"/>
+<circle cx="678.0" cy="562.0" r="1.5" fill="#456052"/>
+<circle cx="699.4" cy="560.0" r="1.5" fill="#456052"/>
+<circle cx="720.9" cy="562.0" r="1.5" fill="#456052"/>
+<circle cx="742.3" cy="560.0" r="1.5" fill="#456052"/>
+<g><title>2026-11-27 · 2 commit(s)
+Projects: RON-ME
+RON-ME: Initial commit
+RON-ME: Update README.md</title><ellipse cx="763.7" cy="562.0" rx="5.2" ry="3.1" transform="rotate(30 763.7 562.0)" fill="#63bb83" stroke="#c7f5ae" stroke-width=".6"/></g>
+<circle cx="785.1" cy="560.0" r="1.5" fill="#456052"/>
+<circle cx="806.6" cy="562.0" r="1.5" fill="#456052"/>
+<circle cx="828.0" cy="560.0" r="1.5" fill="#456052"/>
+<path d="M500 613 C455 606 390 605 150 597" fill="none" stroke="#75553f" stroke-width="3" stroke-linecap="round"/>
+<path d="M500 613 C545 606 610 605 850 597" fill="none" stroke="#75553f" stroke-width="3" stroke-linecap="round"/>
+<text x="116" y="602" text-anchor="end" fill="#a9c2bd" font-family="system-ui,sans-serif" font-size="12">Dec 2026</text>
+<circle cx="472.0" cy="597.0" r="1.5" fill="#456052"/>
+<circle cx="452.0" cy="599.0" r="1.5" fill="#456052"/>
+<circle cx="432.0" cy="597.0" r="1.5" fill="#456052"/>
+<circle cx="412.0" cy="599.0" r="1.5" fill="#456052"/>
+<circle cx="392.0" cy="597.0" r="1.5" fill="#456052"/>
+<circle cx="372.0" cy="599.0" r="1.5" fill="#456052"/>
+<g><title>2026-12-07 · 2 commit(s)
+Projects: BootDev, webflyx
+BootDev: Add BookBot project
+webflyx: A: add contents.md</title><ellipse cx="352.0" cy="597.0" rx="5.2" ry="3.1" transform="rotate(-30 352.0 597.0)" fill="#63bb83" stroke="#c7f5ae" stroke-width=".6"/></g>
+<circle cx="332.0" cy="599.0" r="1.5" fill="#456052"/>
+<g><title>2026-12-09 · 3 commit(s)
+Projects: webflyx
+webflyx: B: My second commit
+webflyx: C: new changes after a typo
+webflyx: C:Adding quotes</title><ellipse cx="312.0" cy="597.0" rx="5.2" ry="3.1" transform="rotate(-30 312.0 597.0)" fill="#63bb83" stroke="#c7f5ae" stroke-width=".6"/></g>
+<g><title>2026-12-10 · 2 commit(s)
+Projects: webflyx
+webflyx: D: new classics file on branch add_classics
+webflyx: E: After making changes by updating the contents.md file</title><ellipse cx="292.0" cy="599.0" rx="5.2" ry="3.1" transform="rotate(-30 292.0 599.0)" fill="#63bb83" stroke="#c7f5ae" stroke-width=".6"/></g>
+<g><title>2026-12-11 · 6 commit(s)
+Projects: webflyx
+webflyx: E: commit to contents.mdq
+webflyx: F: Merge branch &#x27;add_classics&#x27;
+webflyx: G: changes to titles.md
+webflyx: H: After adding a line
+webflyx: I: adding another line about fear
+...and 1 more commits</title><ellipse cx="272.0" cy="597.0" rx="5.2" ry="3.1" transform="rotate(-30 272.0 597.0)" fill="#8edb91" stroke="#c7f5ae" stroke-width=".6"/></g>
+<g><title>2026-12-12 · 8 commit(s)
+Projects: RON-ME, webflyx
+RON-ME: Add custom full-loop workspace banner
+RON-ME: Refresh profile README with live full-loop showcase
+RON-ME: Update profile README
+RON-ME: Use custom workspace banner in profile README
+webflyx: J: update classics.csv
+...and 3 more commits</title><ellipse cx="252.0" cy="599.0" rx="5.2" ry="3.1" transform="rotate(-30 252.0 599.0)" fill="#b8f28b" stroke="#c7f5ae" stroke-width=".6"/></g>
+<path d="M416 640 Q500 625 584 640" fill="none" stroke="#456052" stroke-width="3" stroke-linecap="round"/>
+<text x="500" y="670" text-anchor="middle" fill="#a9c2bd" font-family="system-ui,sans-serif" font-size="12">Each leaf is a day with commits · Hover for projects and change notes · Updated 2026-12-12</text>
+</svg>

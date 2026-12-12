@@ -113,6 +113,12 @@ Not 3D for decoration: space, movement, and hierarchy should make an interface e
 
 <p align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=RON-ME&bg_color=0A0E1A&color=C9D1D9&line=00D4FF&point=EC4899&area=true&area_color=8B5CF6&hide_border=true" alt="RON-ME contribution activity graph" width="100%" /></p>
 
+<!-- CODING HISTORY TREE -->
+## 🌳 A Year of Coding, Growing Day by Day
+
+<p align="center"><img src="assets/coding-history-tree.svg" alt="Tree visualization of my public coding activity over the past year" width="100%" /></p>
+<p align="center"><sub>Each leaf marks a day with commits. Hover over a leaf to see the projects and commit summaries. This tree refreshes daily.</sub></p>
+
 <!-- CONNECT -->
 ## 🌌 Let's Connect
 
