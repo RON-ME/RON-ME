@@ -106,12 +106,9 @@ Not 3D for decoration: space, movement, and hierarchy should make an interface e
     <td align="center" width="50%"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RON-ME&layout=compact&langs_count=8&hide_border=true&bg_color=0A0E1A&title_color=00D4FF&text_color=C9D1D9" alt="RON-ME top languages" /></td>
   </tr>
   <tr>
-    <td align="center" width="50%"><img src="https://streak-stats.demolab.com?user=RON-ME&theme=dark&hide_border=true&background=0A0E1A&ring=00D4FF&fire=EC4899&currStreakLabel=8B5CF6" alt="RON-ME GitHub streak" /></td>
-    <td align="center" width="50%"><img src="https://github-profile-trophy.vercel.app/?username=RON-ME&theme=darkhub&no-frame=true&no-bg=true&column=4&margin-w=8" alt="RON-ME GitHub trophies" /></td>
+    <td align="center" colspan="2"><img src="https://streak-stats.demolab.com?user=RON-ME&theme=dark&hide_border=true&background=0A0E1A&ring=00D4FF&fire=EC4899&currStreakLabel=8B5CF6" alt="RON-ME GitHub streak" /></td>
   </tr>
 </table>
-
-<p align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=RON-ME&bg_color=0A0E1A&color=C9D1D9&line=00D4FF&point=EC4899&area=true&area_color=8B5CF6&hide_border=true" alt="RON-ME contribution activity graph" width="100%" /></p>
 
 <!-- CONNECT -->
 ## 🌌 Let's Connect
